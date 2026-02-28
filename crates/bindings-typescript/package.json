@@ -231,7 +231,7 @@
     "eslint-plugin-jsdoc": "^61.5.0",
     "globals": "^15.14.0",
     "size-limit": "^11.2.0",
-    "svelte": "^5.0.0",
+    "svelte": "^5.53.5",
     "ts-node": "^10.9.2",
     "tsup": "^8.1.0",
     "typescript": "^5.9.3",
