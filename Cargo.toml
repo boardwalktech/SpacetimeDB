@@ -300,7 +300,7 @@ tempdir = "0.3.7"
 tempfile = "3.20"
 termcolor = "1.2.0"
 termtree = "0.5.1"
-thin-vec = "0.2.13"
+thin-vec = "0.2.16"
 thiserror = "1.0.37"
 tokio = { version = "1.37", features = ["full"] }
 tokio_metrics = { version = "0.4.0" }
