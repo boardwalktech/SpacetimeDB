@@ -12,10 +12,10 @@
     "drizzle-orm": "^0.38.3",
     "express": "^4.21.2",
     "jsonwebtoken": "^9.0.2",
-    "node-cron": "^3.0.3",
+    "node-cron": "^4.2.1",
     "postgres": "^3.4.5",
     "socket.io": "^4.8.1",
-    "uuid": "^11.0.3"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "@types/cors": "^2.8.17",
